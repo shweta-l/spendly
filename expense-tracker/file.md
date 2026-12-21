@@ -40,7 +40,7 @@ footer link href from "#" to "/privacy".
 4. Make sure the appearance looks like the website's theme
 
 git commit -m "landing: add privacy policy page and route"
-
+/
 I've attached a screenshot of the updated Spendly hero section design.
 
 Modify only the hero section in @templates/landing.html and @static/css/landing.css
